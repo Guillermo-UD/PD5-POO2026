@@ -17,7 +17,7 @@ se incluyen los diagramas de entidades-relacion y conexiones DB, hechas con la h
 
 ## Enlace al video explicativo
 
-* [Ver demostración del sistema en YouTube](AQUI_VA_TU_ENLACE_DE_YOUTUBE)
+* https://youtu.be/amgsJ3NLpEU
 
 ---
 
